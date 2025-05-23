@@ -8,11 +8,11 @@ void serial_check(){
       // Save to ROM
       prefs.begin("pid-values", false);
       prefs.putFloat("speed", speed);
-      prefs.putChar("flag", side);
+      prefs.putChar("side", side);
       prefs.end();
 
       Serial.print("Updated and saved speed: "); Serial.println(speed);
-      Serial.print("Updated and saved side: "); Serial.println(flag);
+      Serial.print("Updated and saved side: "); Serial.println(side);
     }
   }
 }
