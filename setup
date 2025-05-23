@@ -1,0 +1,30 @@
+Serial.begin(115200);
+
+  // Initialize Preferences and load previous values
+  prefs.begin("pid-values", false);
+  speed = prefs.getFloat("speed", 255); // default to 255
+  side = prefs.getChar("flag", 'r');    // default to 'r'
+  prefs.end();
+
+  pinMode(S0, OUTPUT);
+  pinMode(S1, OUTPUT);
+  pinMode(S2, OUTPUT);
+    
+  pinMode(led, OUTPUT);
+  pinMode(sw, INPUT);
+
+  pinMode(left_motor_forward, OUTPUT);
+  pinMode(left_motor_backward, OUTPUT);
+
+  pinMode(left_motor_speed, OUTPUT);
+  pinMode(right_motor_forward, OUTPUT);
+  pinMode(right_motor_backward, OUTPUT);
+  pinMode(right_motor_speed, OUTPUT);
+  delay(2000);
+  motor(255, 255);
+  delay(2000);
+  motor(0, 0);
+
+  for(int i=0;i<16;i++){
+    
+  }
