@@ -1,5 +1,5 @@
 #include <Preferences.h>
-Preferences preferences;
+Preferences prefs;
 
 #define S0 0  // Control pin S0
 #define S1 1  // Control pin S1
