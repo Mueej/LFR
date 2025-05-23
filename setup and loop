@@ -27,8 +27,11 @@ void setup(){
   motor(0, 0);
 
   for(int i=0;i<16;i++){
-    mid[i] = 2000;
+    mid[i] = 1000;
   }
+  mid[15]=2000;
+  mid[0]=2000;
+  kp=0.125*speed;
 }
 
 void loop() {
