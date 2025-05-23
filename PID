@@ -43,5 +43,5 @@ void run(){
 }
 
 /*
-  while using transition code, sum can never be zero. So while launching change the sum value of 0;
+  while using transition code, sum can never be zero. So while launching change the sum value of 0. Also the stopping at the black box doesnt work;
 */
