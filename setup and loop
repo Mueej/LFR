@@ -28,3 +28,13 @@ Serial.begin(115200);
   for(int i=0;i<16;i++){
     
   }
+
+void loop() {
+  int r = button_read();
+  if(r==1) PID();
+  else if(r==2) sensor_printing();
+  else if(r==3) error_printing();
+  else if(r==4) analog_printing();
+  else if(r==5) cal();
+
+}
